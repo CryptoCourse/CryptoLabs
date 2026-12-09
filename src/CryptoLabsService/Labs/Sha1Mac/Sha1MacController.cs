@@ -69,7 +69,7 @@ namespace CryptoLabsService.Labs.Sha1Mac
             }
 
             return Encoding.ASCII.GetString(message).Contains(";admin=true")
-                       ? "Wellcome to SecretNet!"
+                       ? "Wellcome to secretNet!"
                        : "You are not admin! Goodbye!";
         }
 
